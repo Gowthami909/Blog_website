@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:10px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+input, textarea{
+    width:100%;
+    padding:8px;
+    margin:5px 0;
+}
+
+button{
+    padding:8px 12px;
+    background:#007bff;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+main{
+    padding:20px;
+}
+
+.post{
+    background:white;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:6px;
+}
+
+.editor-box{
+    border:1px solid #ccc;
+    min-height:150px;
+    padding:10px;
+    background:white;
+}
+
+.hidden{display:none;}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+}

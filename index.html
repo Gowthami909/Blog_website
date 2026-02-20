@@ -1,0 +1,79 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog CMS</title>
+
+<meta id="meta-description" name="description" content="Modern Blog Website">
+<meta id="meta-title" name="title" content="My Blog">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h2>My Blog</h2>
+    <nav>
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('editor')">Write</a>
+        <a href="#" onclick="showPage('about')">About</a>
+        <a href="#" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <input type="text" id="search" placeholder="Search..." oninput="renderPosts()">
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home">
+    <div id="posts"></div>
+    <div id="pagination"></div>
+</section>
+
+<!-- EDITOR -->
+<section id="editor" class="hidden">
+    <h3>Create Post</h3>
+
+    <input id="title" placeholder="Title" required>
+    <input id="slug" placeholder="URL Slug (example-post)" required>
+    <input id="author" placeholder="Author" required>
+    <input id="category" placeholder="Category/Tag">
+    <input id="seoTitle" placeholder="SEO Title">
+    <textarea id="seoDesc" placeholder="SEO Description"></textarea>
+    <input type="date" id="publishDate">
+
+    <div contenteditable="true" id="body" class="editor-box"></div>
+
+    <button onclick="savePost()">Publish</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="hidden">
+    <h3>About</h3>
+    <p>This is a modern blog website built with HTML, CSS & JS.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="hidden">
+    <h3>Contact</h3>
+    <input id="contactName" placeholder="Name">
+    <textarea id="contactMsg" placeholder="Message"></textarea>
+
+    <label>Solve: 3 + 4 = ?</label>
+    <input id="captcha">
+    <button onclick="sendContact()">Send</button>
+</section>
+
+</main>
+
+<footer>
+    <h4>Subscribe</h4>
+    <input id="email" placeholder="Enter Email">
+    <button onclick="subscribe()">Subscribe</button>
+    <p>© 2026 My Blog</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
